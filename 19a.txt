@@ -1,0 +1,2 @@
+siddhesh-mahajan@siddhesh-mahajan-Vivobook-ASUSLaptop-X1605VA-X1605VA:~/Handsonlist-2$ mknod myfifo19a p
+
